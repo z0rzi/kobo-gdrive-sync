@@ -1,0 +1,6 @@
+# Configuration file for gdrive-sync.sh
+# Google Drive folder URL
+GDRIVE_URL=https://drive.google.com/drive/folders/17xSH8wiStkw-rQyRLjx9eElatbjcvdAy?usp=sharing
+
+# Books directory (relative to script location or absolute path)
+BOOKS_DIR=../books
