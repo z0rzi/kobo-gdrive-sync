@@ -1,6 +1,12 @@
-# Configuration file for gdrive-sync.sh
-# Google Drive folder URL
-GDRIVE_URL=https://drive.google.com/drive/folders/17xSH8wiStkw-rQyRLjx9eElatbjcvdAy?usp=sharing
+# CLIENT_ID and CLIENT_SECRET from your Google Cloud OAuth credentials
+CLIENT_ID="YOUR_CLIENT_ID_HERE"
+CLIENT_SECRET="YOUR_CLIENT_SECRET_HERE"
 
-# Books directory (relative to script location or absolute path)
-BOOKS_DIR=../books
+# Refresh token that has Drive access (drive.readonly scope)
+REFRESH_TOKEN="YOUR_REFRESH_TOKEN_HERE"
+
+# Google Drive folder ID containing the books
+BOOKS_DRIVE_FOLDER_ID="YOUR_FOLDER_ID_HERE"
+
+# Destination directory on Kobo
+BOOKS_DIR_PATH="/mnt/onboard/Books/"
