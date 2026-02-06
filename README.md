@@ -43,8 +43,18 @@ In the answer, you will find the `refresh_token` field!
 
 1. Connect your Kobo to your computer
 2. Locate the `.adds` folder in your kobo (usually `/mnt/onboard/.adds`)
-3. Copy the `gdrive-sync.sh` and `config.txt` to the `.adds` folder
+3. Copy the `gdrive-sync.sh` and `config.txt` to a new `.adds/gdrive-sync/` folder
 4. Update the `config.txt` file with your information
 5. Copy the `gdrive-sync.ini` to `.adds/nm` to add the NickelMenu entry
 
 And that's it!
+
+## Troubleshooting
+
+If you run the script through NickelMenu, and nothing happens, you can connect to your device through SSH (e.g. using KOReader), and directly try to run the script from there. This way, you will be able to access the standard output.
+```bash
+ssh root@192.168.1.??? -P 2222 "sh /mnt/onboard/.adds/gdrive-sync/gdrive-sync.sh"
+```
+
+- **`curl` or `jq` cannot be found on the reader**  
+  KoboStuff is not properly installed. Try to install it again.
